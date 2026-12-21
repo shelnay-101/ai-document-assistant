@@ -129,6 +129,24 @@ on pushes and pull requests to the main branch.
 - AI-generated answers and citations require verification.
 - Authentication and production cloud deployment
   are planned future improvements.
+  
+## Application Screenshots
+
+### AI Document Assistant
+
+![Chat Interface](docs/chat-interface.png)
+
+### FastAPI Documentation
+
+![Swagger API](docs/swagger-api.png)
+
+### Service Readiness
+
+![Readiness](docs/readiness.png)
+
+### CI Pipeline
+
+![CI Pipeline](docs/ci-pipeline.png)
 
 ## Author
 
