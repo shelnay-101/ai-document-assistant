@@ -11,7 +11,3 @@
 ### Service Readiness
 
 ![Readiness](docs/readiness.png)
-
-### CI Pipeline
-
-![CI Pipeline](docs/ci-pipeline.png)
