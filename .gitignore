@@ -6,4 +6,4 @@ __pycache__/
 .env.*
 uploads/
 **/uploads/
-*.pdf
+*.pdfs3_practice.py
