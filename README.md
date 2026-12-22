@@ -144,9 +144,6 @@ on pushes and pull requests to the main branch.
 
 ![Readiness](docs/readiness.png)
 
-### CI Pipeline
-
-![CI Pipeline](docs/ci-pipeline.png)
 
 ## Author
 
